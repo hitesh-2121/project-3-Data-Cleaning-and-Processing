@@ -1,0 +1,11 @@
+Customer_ID,Name,Age,City,Purchase_Amount
+101,Ali Khan,25,Lahore,1200
+102,Sara Ahmed,30,Karachi,2500
+103,Ahmed Raza,,Islamabad,1800
+104,Fatima Noor,28,lahore,2200
+105,Bilal Khan,35,Karachi,
+106,Ayesha Malik,22,Islamabad,1500
+102,Sara Ahmed,30,Karachi,2500
+107,Usman Ali,29,Lahore,2100
+108,Hina Tariq,,KARACHI,1900
+109,Zain Ahmed,27,Islamabad,1700
